@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="30" fill="#0D0D10"/>
+  <!-- Hanger hook -->
+  <path d="M52 24C52 19.58 55.58 16 60 16C64.42 16 68 19.58 68 24C68 27.5 65.2 29.8 62 31.5V36" stroke="#C8F550" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Hanger shoulders -->
+  <path d="M60 36L28 52H92L60 36Z" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Bag body -->
+  <rect x="24" y="52" width="72" height="48" rx="14" fill="#FF5A36"/>
+  <!-- Bold Y monogram -->
+  <path d="M46 66L60 79L74 66" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 79V89" stroke="#C8F550" stroke-width="6" stroke-linecap="round"/>
+</svg>
